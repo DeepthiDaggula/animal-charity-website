@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animal Charity Organization</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      background: #4CAF50;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #388E3C;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 20px;
+      display: block;
+    }
+
+    nav a:hover {
+      background: #2E7D32;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #388E3C;
+    }
+
+    .programs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      flex: 1 1 250px;
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .donate-btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #4CAF50;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+      margin-top: 15px;
+    }
+
+    .donate-btn:hover {
+      background: #388E3C;
+    }
+
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Animal Charity Organization</h1>
+    <p>Together we can make a difference 🐾</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#mission">Mission</a>
+    <a href="#programs">Programs</a>
+    <a href="#donate">Donate</a>
+  </nav>
+
+  <!-- Mission Section -->
+  <section id="mission">
+    <h2>Our Mission</h2>
+    <p>
+      Our mission is to protect, rescue, and provide a loving home for animals in need. 
+      We strive to raise awareness about animal welfare, promote adoption, and create a safe 
+      environment for abandoned and stray animals.
+    </p>
+  </section>
+
+  <!-- Programs Section -->
+  <section id="programs">
+    <h2>Our Programs</h2>
+    <div class="programs">
+      <div class="card">
+        <h3>Rescue & Shelter</h3>
+        <p>Providing shelter and medical care to abandoned and injured animals.</p>
+      </div>
+      <div class="card">
+        <h3>Adoption Drives</h3>
+        <p>Helping animals find loving families through regular adoption events.</p>
+      </div>
+      <div class="card">
+        <h3>Awareness Campaigns</h3>
+        <p>Educating communities about animal welfare and responsible pet ownership.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donate Section -->
+  <section id="donate">
+    <h2>Support Us</h2>
+    <p>
+      Your generous contributions help us provide food, shelter, and medical assistance 
+      to animals in need. Every donation counts and makes a difference! ❤️
+    </p>
+    <a href="#" class="donate-btn" onclick="donateNow()">Donate Now</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Animal Charity Organization | All Rights Reserved</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function donateNow() {
+      alert("Thank you for choosing to support us! 🐶🐱 We will set up a secure donation gateway soon.");
+    }
+  </script>
+</body>
+</html>
